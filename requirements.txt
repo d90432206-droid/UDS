@@ -1,0 +1,10 @@
+can-isotp==2.0.7
+packaging==25.0
+python-can==4.5.0
+typing_extensions==4.14.0
+udsoncan==1.25.0
+wrapt==1.17.2
+
+pip install can-isotp==2.0.7 packaging==25.0 python-can==4.5.0 typing_extensions==4.14.0 udsoncan==1.25.0 wrapt==1.17.2
+
+
